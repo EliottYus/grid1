@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+}
+.padre{
+    background-color: greenyellow;
+    height: 400px;
+    padding: 5px;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 2fr 2fr 1fr;
+    grid-template-rows: 1fr 5fr 1fr;
+}
